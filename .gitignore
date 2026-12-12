@@ -1,0 +1,29 @@
+
+# Maven build output
+target/
+bin/
+
+# Java compiled files
+*.class
+
+# SQLite database
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Packet captures
+captures/
+*.pcap
+*.pcapng
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
